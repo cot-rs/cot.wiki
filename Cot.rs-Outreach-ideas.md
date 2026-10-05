@@ -19,6 +19,7 @@
   * A guide chapter about deploying strategies
   * Introduce the blog. One idea for a blogpost besides releases info and town hall announcements: "Cot for Django developers", which would be immediately postable on social media and perhaps gained some traction
   * "Edit this page" button on the Guide pages
+  * Showcase section on the website with screenshots
 * **Misc**
   * I think "Rust web framework for lazy developers" is genuinely funny and memorable; we should post it everywhere so that it engraves in peoples' minds
   * Maybe it's worth exploring Python conferences/meetups and do a talk such as "what would Django in Rust look like?"
