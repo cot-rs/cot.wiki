@@ -8,7 +8,6 @@
 * cot: update the cot-site dependency to pull in the change adding the new version of Cot for the guide
 * Announce the release on Bluesky using Cot.rs account using 1.
 * Announce the release on Rust forums, LinkedIn, Hackernews (rare), Reddit, etc. (not all, not always)
-* Add the release info to "This week in Rust" newsletter
 
 ## Can be done later
 
